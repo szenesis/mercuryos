@@ -5,7 +5,7 @@ FROM scratch AS ctx
 COPY build_files /build
 COPY system_files /files
 COPY --from=ghcr.io/ublue-os/brew:latest /system_files /
-COPY --from=ghcr.io/projectbluefin/common:latest /system_files/shared/usr/bin/luks* /usr/bin
+COPY --from=ghcr.io/ublue-os/silverblue-main:latest /system_files/shared/usr/bin/luks* /usr/bin
 COPY cosign.pub /files/etc/pki/containers/mercurium.pub
 
 # Base Image
